@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dra. Juliana VR Therapy | Psicologia e Inovação</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "tertiary": "#2e2e2e",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#eeeeee",
+              "on-secondary-fixed-variant": "#584400",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#e4e2e1",
+              "tertiary-container": "#444444",
+              "primary-fixed": "#bcebf1",
+              "on-error-container": "#93000a",
+              "tertiary-fixed-dim": "#c8c6c6",
+              "surface-container-low": "#f3f3f3",
+              "outline-variant": "#c0c8c9",
+              "secondary-fixed": "#ffe08e",
+              "outline": "#707879",
+              "error": "#ba1a1a",
+              "surface-variant": "#e2e2e2",
+              "on-secondary-fixed": "#241a00",
+              "on-tertiary-fixed-variant": "#474747",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#775e03",
+              "inverse-on-surface": "#f1f1f1",
+              "secondary-container": "#fdd97a",
+              "on-surface-variant": "#404849",
+              "secondary": "#745b01",
+              "primary-container": "#1c4b50",
+              "primary": "#003439",
+              "inverse-primary": "#a1cfd4",
+              "surface-tint": "#38656a",
+              "surface": "#f9f9f9",
+              "surface-dim": "#dadada",
+              "on-tertiary-fixed": "#1b1c1c",
+              "on-tertiary-container": "#b3b1b1",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#e5c366",
+              "on-primary-fixed-variant": "#1f4d52",
+              "background": "#f9f9f9",
+              "on-secondary": "#ffffff",
+              "surface-container-highest": "#e2e2e2",
+              "primary-fixed-dim": "#a1cfd4",
+              "on-primary-fixed": "#002023",
+              "surface-bright": "#f9f9f9",
+              "surface-container-high": "#e8e8e8",
+              "on-background": "#1a1c1c",
+              "on-surface": "#1a1c1c",
+              "on-primary-container": "#8cbabf",
+              "inverse-surface": "#2f3131"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9f9; color: #1a1c1c; }
+        .font-headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .glass-nav { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .text-balance { text-wrap: balance; }
+        .letter-spacing-tight { letter-spacing: -0.02em; }
+        .letter-spacing-wide { letter-spacing: 0.05em; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 shadow-[0_20px_40px_rgba(0,0,0,0.04)] bg-[#1C4B50]">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-primary-container"><img alt="Juliana VR Therapy Logo" class="w-auto object-contain h-12" src="https://lh3.googleusercontent.com/aida/ADBb0uiD8mJd8t2iQTDefeRcVYJSNLY4u0PJ_j43oZ-9F5iNUyL0EeIcbZJiCkHocJHg5YwNKI-4B2r70Up2EaYI64qhydGYxgseFkl2-fDjeYhRiSt1tIkti5W7CyYPEVPeYhVTs5W6iME7k3JsJ4DYfjXT-AUXjP9f5siiz2XXgEnuLscWJODU6Wu6UOD1r5zIu42Xaf4MmjH2H_n7SaEmBigHn1VVpOyhpWXVaa_AkwAEO_6mKpDR1ITBxQS2pRaC2nQpS8doWQOx" style=""/></div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-headline text-sm font-bold letter-spacing-tight border-b-2 pb-1 transition-transform duration-300 hover:scale-105 text-white/90 border-white" href="#" style="">Home</a>
+<a class="font-headline text-sm font-bold letter-spacing-tight hover:text-primary-container transition-transform duration-300 hover:scale-105 text-white/90" href="#sobre" style="">Sobre</a>
+<a class="font-headline text-sm font-bold letter-spacing-tight hover:text-primary-container transition-transform duration-300 hover:scale-105 text-white/90" href="#vr-therapy" style="">VR Therapy</a>
+<a class="font-headline text-sm font-bold letter-spacing-tight hover:text-primary-container transition-transform duration-300 hover:scale-105 text-white/90" href="#contato" style="">Contato</a>
+</div>
+<a class="hidden md:block px-6 py-2.5 rounded-full font-headline text-sm font-bold tracking-tight hover:scale-105 transition-transform duration-300 shadow-lg bg-secondary-container text-on-secondary-container" href="https://wa.me/yourlink" style="">
+            Agende sua sessão
+        </a>
+<button class="md:hidden text-white" style="">
+<span class="material-symbols-outlined" style="">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative pt-32 pb-20 md:pt-48 md:pb-40 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide text-primary mb-4 block" style="">Pioneirismo em Saúde Mental</span>
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold text-primary-container leading-[1.1] letter-spacing-tight mb-8 text-balance" style="">
+                Diagnóstico não é rótulo, é libertação!
+            </h1>
+<p class="font-body text-xl text-on-surface-variant leading-relaxed mb-10 max-w-lg" style="">
+                Vença fobias e traumas com a inovação da Realidade Virtual. Uma abordagem clínica moderna para transformar sua relação com o medo.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-full font-headline font-bold text-lg flex items-center justify-center gap-3 hover:scale-105 transition-all duration-300 shadow-xl" href="https://wa.me/yourlink" style="">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>chat</span>
+                    Agende sua sessão agora
+                </a>
+</div>
+</div>
+<div class="relative">
+<img alt="Dra. Juliana em sessão de Realidade Virtual" class="relative z-10 w-full h-auto object-cover rounded-2xl transition-all duration-700 image-rendering-auto" src="https://lh3.googleusercontent.com/aida/ADBb0uiSBUlmmzi34saVM6gZhP5YtLnsQ6s7p_8rDs2JGDHevprPpt8FzOcvN2XBX0b4TRXyLstiRZhh4z1TC_2sd-BZkABtD4lbbuLOQE-8EASsaZZRSk5nFthXqcvB5wVzvhi3R7qp60pYqfB8_HUYDvhMJ2Jp8cDkDtxQVkliAHHQcvw206cCata4naN4LcLkdTVJFAz8RItLWMnOa5EXpIcPTwi6fTCDuYOgwbGnilgRc3uY49zeTfAlWfS6NQpU4WP6dmUlhI7QAA" style=""/>
+<div class="absolute -bottom-10 -left-10 bg-white p-8 rounded-DEFAULT shadow-xl z-20 max-w-xs border-l-4 border-secondary">
+<p class="font-body text-sm italic text-on-surface-variant" style="">"A tecnologia nos permite ir onde o medo nos impedia de chegar."</p>
+</div>
+</div>
+</div>
+</header>
+<!-- VR Therapy Section -->
+<section class="py-24" id="vr-therapy" style="background-color: #1C4B50;">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide mb-2 block text-secondary-container" style="">Inovação Clínica</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold letter-spacing-tight text-white" style="">Benefícios da Realidade Virtual</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-24">
+<!-- Card 1 -->
+<div class="p-10 rounded-lg group hover:bg-primary-container transition-all duration-500 shadow-sm hover:shadow-2xl bg-white/10">
+<div class="w-16 h-16 rounded-full flex items-center justify-center mb-8 group-hover:bg-white/20 transition-colors bg-white/20">
+<span class="material-symbols-outlined group-hover:text-white text-3xl text-white" style="">precision_manufacturing</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4 group-hover:text-white text-white" style="">Maior Precisão no Diagnóstico</h3>
+<p class="font-body group-hover:text-white/80 leading-relaxed text-white/80" style="">Os testes simulam contextos reais e fornecem dados objetivos sobre atenção, memória e funções executivas.</p>
+</div>
+<!-- Card 2 -->
+<div class="p-10 rounded-lg group hover:bg-primary-container transition-all duration-500 shadow-sm hover:shadow-2xl bg-white/10">
+<div class="w-16 h-16 rounded-full flex items-center justify-center mb-8 group-hover:bg-white/20 transition-colors bg-white/20">
+<span class="material-symbols-outlined group-hover:text-white text-3xl text-white" style="">insights</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4 group-hover:text-white text-white" style="">Resultados rápidos e científicos</h3>
+<p class="font-body group-hover:text-white/80 leading-relaxed text-white/80" style="">Relatórios com gráficos, tabelas e linguagem simples, entregues em até 30 minutos após o teste.</p>
+</div>
+<!-- Card 3 -->
+<div class="p-10 rounded-lg group hover:bg-primary-container transition-all duration-500 shadow-sm hover:shadow-2xl bg-white/10">
+<div class="w-16 h-16 rounded-full flex items-center justify-center mb-8 group-hover:bg-white/20 transition-colors bg-white/20">
+<span class="material-symbols-outlined group-hover:text-white text-3xl text-white" style="">volunteer_activism</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-4 group-hover:text-white text-white" style="">Tecnologia que acolhe, não afasta</h3>
+<p class="font-body group-hover:text-white/80 leading-relaxed text-white/80" style="">Aliamos inovação e empatia: a tecnologia é uma ponte, não uma barreira.</p>
+</div>
+</div>
+<!-- YouTube Video Placeholder Section -->
+<div class="max-w-4xl mx-auto rounded-lg overflow-hidden shadow-2xl aspect-video relative group" style="border: 1px solid rgba(255,255,255,0.1);"><img alt="Especialista em Realidade Virtual" class="w-full h-full object-cover shadow-2xl transition-transform duration-700 hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida/ADBb0uh9uenT3mWqbW6tfnRvxAyPxg9rh15PC9LUsb5Us6m3Li4gNPji-ejIXHZSvv_yaHoEZA_bA3BPK4H3f68NtC5DBmeM91Sbtl9MZuDdizZgFsIfpNXjAS0QzxKLoff76QdfuGz2Bq6alAhd11STzJoHRfbLGe-Imto_D-93PgirJXAkZKijPxZwghKVOCEjaXFyAvtTbbZTlhyfbSmcKFOGGCj1erjVk55bG3O3QK9pQkwBA-kQ4fgXpao9UI9rvvjV-zeh5RP9ug" style=""/></div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface" id="sobre">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1">
+<img alt="Dra. Juliana dos Santos - Perfil Profissional" class="rounded-lg shadow-2xl w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0ujFx6MUr9OH0V-tA07rR6GR6Xju1sbCNNXXlhhl9SpflyOL7C9jhLuDGZN01xgktIJrmsQcBPV3EJVA9fCynjg618NeJtzRhh_t5UEaYDkl5kw16EZSdAqF-YxkGODNUH26SNiZ6qvBrW-bPowSbXzTN51yZtpW6Zm0N1z6L3Jp-kKOfELzKe3H88FgTuTHpibF7ac7GjJI0M8nXIJsSZMH34OR7zqeA-sCFOwEZ7ZgaZ6mCfbbKi3JuuZANuKWPnyACp_0kkN8bw" style=""/>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide text-primary mb-4 block" style="">Especialista</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-primary-container mb-8 leading-tight" style="">Clareza para agir, Diagnóstico para evoluir</h2>
+<div class="space-y-6">
+<p class="font-body text-lg text-on-surface-variant leading-relaxed" style="">
+                    Como psicóloga clínica, meu foco é integrar a profundidade da análise tradicional com a eficiência das tecnologias de exposição. Acredito que o diagnóstico deve ser uma bússola, não uma sentença.
+                </p>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed" style="">
+                    Dra. Juliana dos Santos possui vasta experiência em transtornos de ansiedade e fobias específicas, utilizando a Realidade Virtual como ferramenta central para resultados mais rápidos e sustentáveis.
+                </p>
+<div class="pt-6">
+<a class="inline-flex items-center gap-2 font-headline font-bold text-primary-container hover:translate-x-2 transition-transform" href="#contato" style="">
+                        Conheça minha trajetória <span class="material-symbols-outlined" style="">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- VR Neuropsychological Evaluation Section -->
+<section class="py-24 overflow-hidden" style="background-color: #1C4B50;">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="font-headline text-3xl md:text-4xl font-extrabold text-center mb-16 max-w-4xl mx-auto leading-tight text-white" style="">
+            O que pode ser diagnosticado com a avaliação neuropsicológica com realidade virtual?
+        </h2>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+<div class="relative flex justify-center">
+<div class="absolute inset-0 bg-primary-container/5 rounded-full blur-3xl scale-125"></div>
+<img alt="VR Headset 3D Render" class="relative z-10 w-full max-w-md h-auto drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida/ADBb0ujjYZHGgM8IzZT44laYfzUzc3jSbAv2_w5oN0U6Tjb6ojqaW0z7blQXuJOAIJ8kw2bXFAtNhd3tlixenNsGHsOOAlEN8xuAfCD8Csib3qn-L97DX2AoaWRgSbvek549kMsrCvZnZLjkuzEharY1ZvzpSXcsvpYxai5tgq5nmOdPtWz_epTXiByQxY8NY2KK1ejJvuQ9mKLVvavw4nND0TH1EN27IGsjE92uMN2oFOouBAx48omiDvd3Lyp5xBTgZ4NFQff5JTc_2A" style=""/>
+</div>
+<div class="space-y-8">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#F6D374] text-3xl shrink-0 text-secondary-container" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<p class="font-body text-lg leading-relaxed text-white/90" style="">
+<strong class="text-white">Patologias</strong> como Depressão, Ansiedade, Transtorno Bipolar, Transtorno Alimentar, Esquizofrenia, TDAH e Transtorno do Espectro Autista.
+                    </p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#F6D374] text-3xl shrink-0 text-secondary-container" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<p class="font-body text-lg leading-relaxed text-white/90" style="">
+<strong class="text-white">Danos de Lesões Cerebrais adquiridas</strong>.
+                    </p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#F6D374] text-3xl shrink-0 text-secondary-container" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<p class="font-body text-lg leading-relaxed text-white/90" style="">
+<strong class="text-white">Doenças Neurodegenerativas</strong> como a doença de Parkinson, a doença de Alzheimer, a Esclerose Múltipla ou outras doenças menos comuns, como a doença de Wilson.
+                    </p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#F6D374] text-3xl shrink-0 text-secondary-container" style='font-variation-settings: "FILL" 1;'>check_circle</span>
+<p class="font-body text-lg leading-relaxed text-white/90" style="">
+<strong class="text-white">Comprometimento Cognitivo e Demência</strong>.
+                    </p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-12 border-t border-white/10">
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-[#F6D374] text-4xl mb-4 text-secondary-container" style="">lightbulb</span>
+<p class="font-headline font-semibold text-balance text-white" style="">Tenha um laudo psicológico para atestar sua real condição</p>
+</div>
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-[#F6D374] text-4xl mb-4 text-secondary-container" style="">lightbulb</span>
+<p class="font-headline font-semibold text-balance text-white" style="">Conheça mais sobre você e passe a organizar sua vida com mais clareza</p>
+</div>
+<div class="flex flex-col items-center text-center px-4">
+<span class="material-symbols-outlined text-[#F6D374] text-4xl mb-4 text-secondary-container" style="">lightbulb</span>
+<p class="font-headline font-semibold text-balance text-white" style="">Saia da dúvida e descubra como é poderoso conhecer quem você é</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Treatment Areas -->
+<section class="py-24 bg-surface-container">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-20">
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide text-primary mb-2 block" style="">Áreas de Atuação</span>
+<h2 class="font-headline text-4xl font-bold text-primary-container" style="">Especialidades Clínicas</h2>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-5 gap-4 md:gap-8">
+<div class="bg-surface p-8 rounded-DEFAULT text-center shadow-sm hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary/40" style="">psychology</span>
+<h4 class="font-headline font-bold text-sm text-primary-container" style="">Ansiedade</h4>
+</div>
+<div class="bg-surface p-8 rounded-DEFAULT text-center shadow-sm hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary/40" style="">visibility</span>
+<h4 class="font-headline font-bold text-sm text-primary-container" style="">Fobias</h4>
+</div>
+<div class="bg-surface p-8 rounded-DEFAULT text-center shadow-sm hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary/40" style="">healing</span>
+<h4 class="font-headline font-bold text-sm text-primary-container" style="">Traumas</h4>
+</div>
+<div class="bg-surface p-8 rounded-DEFAULT text-center shadow-sm hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary/40" style="">self_improvement</span>
+<h4 class="font-headline font-bold text-sm text-primary-container" style="">Depressão</h4>
+</div>
+<div class="bg-surface p-8 rounded-DEFAULT text-center shadow-sm hover:scale-105 transition-all">
+<span class="material-symbols-outlined text-3xl mb-4 text-primary/40" style="">trending_up</span>
+<h4 class="font-headline font-bold text-sm text-primary-container" style="">Crescimento</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof -->
+<section class="py-24 bg-surface overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide text-primary mb-2 block" style="">Experiências</span>
+<h2 class="font-headline text-4xl font-bold text-primary-container max-w-md" style="">O que dizem nossos pacientes</h2>
+</div>
+<div class="flex gap-4 pb-2">
+<div class="flex items-center gap-2">
+<span class="font-bold text-primary" style="">CRP Ativo</span>
+<div class="w-12 h-px bg-primary/20"></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="p-10 bg-surface-container-low rounded-lg border-l-4 border-secondary">
+<p class="font-body text-lg italic text-on-surface-variant mb-6 leading-relaxed" style="">
+                    "A Realidade Virtual me permitiu enfrentar meu medo de dirigir de uma forma que eu nunca imaginei possível. A Dra. Juliana passou muita segurança durante todo o processo."
+                </p>
+<p class="font-headline font-bold text-primary-container" style="">Paciente Anônimo, 34 anos</p>
+</div>
+<div class="p-10 bg-surface-container-low rounded-lg border-l-4 border-secondary">
+<p class="font-body text-lg italic text-on-surface-variant mb-6 leading-relaxed" style="">
+                    "Depois de anos travado por traumas de infância, a abordagem tecnológica unida à empatia da Juliana me deu as ferramentas para finalmente seguir em frente."
+                </p>
+<p class="font-headline font-bold text-primary-container" style="">Paciente Anônimo, 29 anos</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA Footer -->
+<section class="relative py-24 bg-[#1C4B50]" id="contato">
+<div class="max-w-4xl mx-auto px-8 text-center relative z-10">
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-white mb-8" style="">Pronto para sua jornada de libertação?</h2>
+<p class="font-body text-xl text-white/90 mb-12" style="">
+            Dê o primeiro passo para uma vida sem as amarras do medo. Agende sua consulta inicial agora pelo WhatsApp.
+        </p>
+<a class="inline-flex bg-secondary-container text-on-secondary-container px-12 py-5 rounded-full font-headline font-bold text-xl hover:scale-105 transition-all duration-300 shadow-2xl items-center gap-4" href="https://wa.me/yourlink" style="">
+<span class="material-symbols-outlined" style='font-variation-settings: "FILL" 1;'>chat</span>
+            Falar com Dra. Juliana
+        </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="dark:bg-slate-950 w-full py-20 bg-[#1C4B50]">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 px-12 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-bold mb-6 text-white" style=""><img alt="Juliana VR Therapy Logo" class="h-16 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0uhAqM8dsfKNR4ae9qGXBD2Q8bvh46O2gD4MyCL_i8gyf0AfojBP93IU_BVneitwR3vAJK_ZtyNSyfWlR8ZtPFQUfg6BZVeX1jfPeZNMKgB0Y_Pe12lsJoJBPOPyDB7JlZ3x5MleGEZctBO3E5a7ZqNxxLfstZ-q8bDxXORKNqgYh09owBaFeJMeNtQXKPmVWb0eCcOxT9KOJg3Z9QwwQdPmy5VKRZoco1cr0n2ATRg5bmHW5xwXjXNxwgwPPJy1LhGMjTAhusio" style=""/></div>
+<p class="font-body text-sm dark:text-slate-500 leading-[1.6] text-white/70" style="">
+                Especialista em Psicologia Clínica e Realidade Virtual Aplicada. Transformando vidas através da inovação e empatia.
+            </p>
+</div>
+<div class="flex flex-col gap-4">
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide text-secondary-container" style="">Navegação</span>
+<a class="dark:text-slate-500 hover:text-[#F6D374] transition-colors text-sm text-white/70" href="#" style="">Privacidade</a>
+<a class="dark:text-slate-500 hover:text-[#F6D374] transition-colors text-sm text-white/70" href="#" style="">Termos</a>
+<a class="font-semibold text-sm text-white" href="#" style="">CRP Ativo: 12/3267</a>
+</div>
+<div>
+<span class="font-label uppercase text-[10px] font-bold letter-spacing-wide mb-6 block text-secondary-container" style="">Direitos</span>
+<p class="font-body text-sm dark:text-slate-500 leading-[1.6] text-white/70" style="">
+                © 2024 Clinical Sanctuary. Ética Profissional em conformidade com o CFP.
+            </p>
+<div class="mt-6 flex gap-4">
+<span class="material-symbols-outlined text-white/50" style="">psychology_alt</span>
+<span class="material-symbols-outlined text-white/50" style="">verified_user</span>
+</div>
+</div>
+</div>
+</footer>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-secondary-container rounded-full shadow-[0_20px_40px_rgba(0,0,0,0.1)] hover:scale-110 transition-transform duration-300 w-[64px] h-[64px] flex items-center justify-center p-0" href="https://wa.me/yourlink" style="">
+<span class="material-symbols-outlined text-on-secondary-container text-3xl" style='font-variation-settings: "FILL" 1;'>chat</span>
+</a>
+</body></html>
